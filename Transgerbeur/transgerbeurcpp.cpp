@@ -57,6 +57,14 @@ void main()
     tabCasier[0] = c1;
 
  
- 
+    cout << endl << "taille char :" << sizeof(char) << endl;
+    cout << "taille int :" << sizeof(int) << endl;
+    cout << "taille float :" << sizeof(float) << endl;
+    cout << "taille Spalette :" << sizeof(Spallette) << endl;
+    cout << "taille SRouleau :" << sizeof(Srouleau) << endl;
+    cout << "taille Union Contenu :" << sizeof(UContenu) << endl;
+    cout << "taille Structure Contenu :" << sizeof(Scontenu) << endl;
+    cout << "taille Scasier :" << sizeof(SCasier) << endl;
+    cout << "taille tabCasier :" << sizeof(tabCasier) << endl;
 }
 
