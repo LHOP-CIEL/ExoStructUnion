@@ -123,11 +123,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="mainTransgerbeur.cpp" />
     <ClCompile Include="transgerbeurcpp.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="transgerbeur.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
