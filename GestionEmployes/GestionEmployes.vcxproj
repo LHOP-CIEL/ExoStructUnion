@@ -124,10 +124,6 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="gestionEmp.cpp" />
-    <ClCompile Include="mainGestionEmp.cpp" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="GestionEmp.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
