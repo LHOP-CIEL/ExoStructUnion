@@ -46,7 +46,12 @@ void main()
 {
 	cout << "le nom du programme est : gestionEmp \n";
     
+    Employe umEmploye;
 
+
+
+    inisitalisationEmploye(umEmploye);
+    afficherEmploye(umEmploye);
 }
 
 
