@@ -9,10 +9,21 @@ struct date {
 };
 
 
+ struct Employe{
+    string nom;
+    string prenom;
+    date date_embauche;
+    date date_prise_fonction;
+};
+
 
 void main()
 {
-	cout << "le nom du programme est : gestionEmp";
+	cout << "le nom du programme est : gestionEmp \n";
+    Employe emp;
+
+    
+
 }
 
 
